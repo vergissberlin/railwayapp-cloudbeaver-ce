@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.4](https://github.com/vergissberlin/railwayapp-cloudbeaver-ce/compare/railwayapp-cloudbeaver-ce-v0.2.3...railwayapp-cloudbeaver-ce-v0.2.4) (2026-11-30)
+
+
+### Chores
+
+* **deps:** update dbeaver/cloudbeaver docker tag to v26.2.5 ([#11](https://github.com/vergissberlin/railwayapp-cloudbeaver-ce/issues/11)) ([1021e68](https://github.com/vergissberlin/railwayapp-cloudbeaver-ce/commit/1021e68dc2ec166066b87168d116923c4c793164))
+
 ## [0.2.3](https://github.com/vergissberlin/railwayapp-cloudbeaver-ce/compare/railwayapp-cloudbeaver-ce-v0.2.2...railwayapp-cloudbeaver-ce-v0.2.3) (2026-11-07)
 
 
