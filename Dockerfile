@@ -1,4 +1,4 @@
-ARG VERSION=26.2.5
+ARG VERSION=26.3.0
 
 FROM dbeaver/cloudbeaver:${VERSION}
 
